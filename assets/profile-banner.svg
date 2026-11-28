@@ -1,0 +1,74 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 960 260">
+
+  <title>LH DevLab — Beyond the Code.</title>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0"
+                    x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D10"/>
+      <stop offset="100%" stop-color="#101E2C"/>
+    </linearGradient>
+
+    <linearGradient id="brand" x1="0" y1="0"
+                    x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="260" rx="16"
+        fill="url(#background)"/>
+
+  <path
+    d="M720 260 L920 60
+       M770 260 L960 70
+       M820 260 L960 120"
+    stroke="#38BDF8"
+    stroke-width="1.5"
+    opacity="0.09"
+  />
+
+  <g transform="translate(70 55) scale(1.44)">
+    <path
+      d="M31 5 L12 17 Q8 19 8 24 V76
+         Q8 81 13 84 L32 95 Q36 97 41 94
+         L65 80 V55 L31 74 Z"
+      fill="url(#brand)"
+    />
+
+    <path
+      d="M48 33 L70 20 Q74 18 78 20
+         L91 28 Q95 30 95 35 V77
+         Q95 81 91 84 L73 95 V42 L48 56 Z"
+      fill="url(#brand)"
+    />
+  </g>
+
+  <path d="M265 65 V195"
+        stroke="#94A3B8"
+        opacity="0.4"/>
+
+  <text x="302" y="119"
+        font-family="Arial, sans-serif"
+        font-size="57"
+        font-weight="700"
+        fill="#F8FAFC">LH <tspan fill="#38BDF8">DevLab</tspan></text>
+
+  <text x="305" y="159"
+        font-family="Arial, sans-serif"
+        font-size="25"
+        letter-spacing="2"
+        fill="#94A3B8">Beyond the Code.</text>
+
+  <text x="305" y="200"
+        font-family="Arial, sans-serif"
+        font-size="12"
+        letter-spacing="3"
+        fill="#38BDF8">SOFTWARE ENGINEERING &amp; INNOVATION</text>
+
+  <rect y="256" width="960" height="4"
+        fill="url(#brand)"/>
+
+</svg>
