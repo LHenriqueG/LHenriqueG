@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="./assets/profile-banner.svg"
+    alt="LH DevLab — Beyond the Code."
+    width="100%"
+  />
+</p>
 
 # Hi, I'm Luís Henrique!
 
